@@ -88,12 +88,32 @@ Browse the collection and choose your next experiment.
 
 **Behind the experiments** · Numerical solvers, parametric CAD, mesh generation, 3D visualization, signal processing and model order reduction.
 
-## Selected research and engineering
+## Selected Publications
 
-- **[Stable Model Reduction for Time-Domain Room Acoustics](https://doi.org/10.1002/nme.70295)** · *International Journal for Numerical Methods in Engineering*, 2026. Our structure-preserving approach achieved a 100-fold speedup in the reported two-dimensional studies.
-- **[Non-intrusive acoustic modeling](https://doi.org/10.2139/ssrn.7412273)** · SSRN preprint, 2026. How does sparse training data affect predictions?
-- **[The Cloud Beneath the Ice](https://satish-bonthu.github.io/iceland-cfd/#related-iceland-research)** · IGEC 2025. An examination of the environmental and socioeconomic costs of data centers in Iceland.
-- **[North Sailing propeller retrofit](https://satish-bonthu.github.io/iceland-cfd/)** · ASME IMECE 2023. CFD analysis of a whale-watching vessel's propeller retrofit.
+### Journal article
+
+**[Stable Model Reduction for Time-Domain Room Acoustics: A Structure-Preserving Formulation for Complex Boundaries](https://doi.org/10.1002/nme.70295)**  
+Satish Bonthu, Hermes Sampedro Llopis, Solvi Thrastarson, Finnur Pind and Runar Unnthorsson  
+*International Journal for Numerical Methods in Engineering*, 127(5), e70295 · 2026  
+Our structure-preserving approach achieved a 100-fold speedup in the reported two-dimensional studies.
+
+### Conference contributions
+
+- **[The Cloud Beneath the Ice: Environmental and Socio-Economic Impacts of Iceland’s Data Center Boom](https://www.researchgate.net/publication/398095711)**  
+  Satish Bonthu and Runar Unnthorsson · IGEC 2025
+- **[Wind-Driven Ventilation for Energy-Resilient Sanitation Retrofits in Cold Climates: A CFD-Based Evaluation of Odor Removal and Airflow Performance](https://www.researchgate.net/publication/398095712)**  
+  Satish Bonthu and Runar Unnthorsson · IGEC 2025
+- **[Numerical Investigation and Validation of Transient Cavitating Characteristics in Hydraulic Piping Systems](https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/7/163664/files/2024/06/ICNMMF5_BoA.pdf#page=181)**  
+  Satish Bonthu, Odinn Eldon Ragnarsson and Lydur Thorgeirsson · ICNMMF 2024 · Presentation and conference abstract
+- **[Improving Fuel Efficiency of a Boat by Retrofitting Propeller Modelling and Experimental Validation](https://doi.org/10.1115/IMECE2023-113318)**  
+  Satish Bonthu, Runar Unnthorsson, Hordur Sigurbjarnarson and Stefán Gunnarsson · ASME IMECE 2023
+
+### Preprint
+
+**[A Non-Intrusive Data-Driven Surrogate for Parametric Wave-Based Room Acoustics: Performance Limits and Data Sparsity Challenges](https://doi.org/10.2139/ssrn.7412273)**  
+Burhanuddin Sakarwala, Satish Bonthu, Rúnar Unnthórsson and Michael Kozak · SSRN, 2026
+
+[Google Scholar](https://scholar.google.com/citations?user=nZa6E0YAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-6269-9780) · [ResearchGate](https://www.researchgate.net/profile/Satish-Bonthu)
 
 ## Methods and tools
 
