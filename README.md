@@ -145,20 +145,34 @@ My experience includes engineering simulation and technical leadership roles at 
 | **Spatial discretization** | Finite volume (FVM), finite element (FEM), finite difference (FDM), spectral element (SEM) and discontinuous Galerkin finite element (DGFEM) methods |
 | **Spatial discretization · lattice and particle methods** | Lattice Boltzmann method (LBM) and smoothed particle hydrodynamics (SPH) |
 | **Model order reduction** | Proper orthogonal decomposition (POD), Galerkin projection, symplectic projection and dynamic mode decomposition (DMD) |
-| **Numerical linear algebra** | Singular value decomposition (SVD) and eigendecomposition |
-| **Scientific machine learning** | Surrogate modeling and data-driven dynamical systems |
-| **Signal processing** | Fourier transforms, impulse response analysis and spectral analysis |
+| **Numerical linear algebra** | Singular value decomposition (SVD), eigendecomposition and Krylov subspace methods |
+| **Time integration** | Explicit and implicit schemes, including Runge–Kutta methods |
+| **Scientific machine learning** | Neural networks, surrogate modeling and data-driven dynamical systems |
+| **Optimization** | Design of experiments, response surfaces and evolutionary algorithms |
+| **Signal processing** | Fast Fourier transforms (FFT), convolution, impulse response analysis and spectral analysis |
 
-### Programming
+### Programming & Scientific Computing
 
-![MATLAB](https://img.shields.io/badge/MATLAB-B84E12?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-B84E12?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-355F9F?style=flat-square&logo=scipy&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=white)
+
+### Simulation & CAE
+
+![STAR-CCM+](https://img.shields.io/badge/STAR--CCM%2B-005F87?style=flat-square) ![Ansys Fluent](https://img.shields.io/badge/Ansys_Fluent-855900?style=flat-square) ![OpenFOAM](https://img.shields.io/badge/OpenFOAM-1B4D8A?style=flat-square) ![COMSOL](https://img.shields.io/badge/COMSOL-1261A0?style=flat-square) ![XFlow](https://img.shields.io/badge/XFlow-A53232?style=flat-square) ![Abaqus](https://img.shields.io/badge/Abaqus-005386?style=flat-square)
 
 ### Acoustics
 
 ![STAR-CCM+](https://img.shields.io/badge/STAR--CCM%2B-005F87?style=flat-square) ![Ansys Fluent](https://img.shields.io/badge/Ansys_Fluent-855900?style=flat-square) ![Wave6](https://img.shields.io/badge/Wave6-174A78?style=flat-square) ![Treble](https://img.shields.io/badge/Treble-00695C?style=flat-square)
 
-### Additional Simulation & Meshing Tools
+### CAD, Geometry & Meshing
 
-![OpenFOAM](https://img.shields.io/badge/OpenFOAM-1B4D8A?style=flat-square) ![COMSOL](https://img.shields.io/badge/COMSOL-1261A0?style=flat-square) ![XFlow](https://img.shields.io/badge/XFlow-A53232?style=flat-square) ![Gmsh](https://img.shields.io/badge/Gmsh-336699?style=flat-square) ![Netgen](https://img.shields.io/badge/Netgen-447A4B?style=flat-square)
+![Gmsh](https://img.shields.io/badge/Gmsh-336699?style=flat-square) ![Netgen](https://img.shields.io/badge/Netgen-447A4B?style=flat-square) ![FreeCAD](https://img.shields.io/badge/FreeCAD-315F91?style=flat-square&logo=freecad&logoColor=white) ![SolidWorks](https://img.shields.io/badge/SolidWorks-B31721?style=flat-square) ![CATIA](https://img.shields.io/badge/CATIA-005386?style=flat-square)
+
+### Visualization & Interactive Development
+
+![ParaView](https://img.shields.io/badge/ParaView-306796?style=flat-square) ![Three.js](https://img.shields.io/badge/Three.js-222222?style=flat-square&logo=threedotjs&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-BD3515?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+
+### Development & Research
+
+![Git](https://img.shields.io/badge/Git-C33821?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1662C3?style=flat-square&logo=githubactions&logoColor=white) ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-B74612?style=flat-square&logo=jupyter&logoColor=white)
 
 [Engineering portfolio](https://satish-bonthu.github.io/) · [Contact me on LinkedIn](https://www.linkedin.com/in/satish-bonthu-cfd-guru/)
