@@ -115,6 +115,27 @@ Burhanuddin Sakarwala, Satish Bonthu, Rúnar Unnthórsson and Michael Kozak · S
 
 [Google Scholar](https://scholar.google.com/citations?user=nZa6E0YAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-6269-9780) · [ResearchGate](https://www.researchgate.net/profile/Satish-Bonthu)
 
+## Computational Physics & Engineering
+
+Over nearly two decades, I have applied computational methods to engineering problems across automotive, aerospace, marine, energy, manufacturing, electronics and the built environment.
+
+My experience includes engineering simulation and technical leadership roles at CD-adapco, Siemens Digital Industries Software, VIAS3D and emerging technology companies.
+
+| Discipline | Areas of expertise |
+| --- | --- |
+| **Fluid Dynamics** | Aerodynamics, hydrodynamics, turbulence, internal and external flows |
+| **Multiphase Flows** | Cavitation, free-surface flows, boiling, evaporation and other phase changes |
+| **Particle Dynamics** | Discrete element method (DEM), Lagrangian particle tracking and particle-laden flows |
+| **Structural Mechanics** | Finite element analysis, structural dynamics, modal analysis and vibrations |
+| **Acoustics** | Aeroacoustics, vibroacoustics, computational room acoustics and HVAC noise |
+| **Thermal Sciences** | Conjugate heat transfer, electronics cooling, thermal management and radiation |
+| **Electrochemistry** | Electrochemical modeling and coupled transport phenomena |
+| **Environmental Engineering** | Wind engineering, pedestrian comfort, indoor air quality and pollutant dispersion |
+| **Design Optimization** | Parametric design, design space exploration and multidisciplinary optimization |
+| **Multiphysics** | Fluid–structure interaction and coupled thermal, fluid and structural simulations |
+
+[Explore my engineering consulting portfolio →](https://satish-bonthu.github.io/consulting/)
+
 ## Methods and tools
 
 **Numerical methods** · Spectral elements, discontinuous Galerkin methods, finite volumes, POD and dynamic mode decomposition
