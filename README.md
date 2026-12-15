@@ -2,9 +2,9 @@
 
 # Satish Bonthu
 
-**Computational engineer · PhD researcher at the University of Iceland**
+**Computational Engineer · Scientific Researcher · Technology Builder**
 
-Room acoustics · Computational fluid dynamics · Scientific software
+Computational Physics · Reduced Order Modeling · Scientific Computing · Engineering Software
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Engineering-152b35?style=flat-square)](https://satish-bonthu.github.io/)
 [![Precious Labs](https://img.shields.io/badge/Precious_Labs-Experiments-00695c?style=flat-square)](https://satish-bonthu.github.io/interactive-labs/)
