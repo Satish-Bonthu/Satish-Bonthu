@@ -136,10 +136,29 @@ My experience includes engineering simulation and technical leadership roles at 
 
 [Explore my engineering consulting portfolio →](https://satish-bonthu.github.io/consulting/)
 
-## Methods and tools
+## Scientific Computing & Engineering Tools
 
-**Numerical methods** · Spectral elements, discontinuous Galerkin methods, finite volumes, POD and dynamic mode decomposition
+### Numerical Methods
 
-**Scientific computing** · Python, MATLAB, OpenFOAM, STAR-CCM+, ANSYS Fluent and COMSOL
+| Category | Methods |
+| --- | --- |
+| **Spatial discretization** | Finite volume (FVM), finite element (FEM), finite difference (FDM), spectral element (SEM) and discontinuous Galerkin finite element (DGFEM) methods |
+| **Spatial discretization · lattice and particle methods** | Lattice Boltzmann method (LBM) and smoothed particle hydrodynamics (SPH) |
+| **Model order reduction** | Proper orthogonal decomposition (POD), Galerkin projection, symplectic projection and dynamic mode decomposition (DMD) |
+| **Numerical linear algebra** | Singular value decomposition (SVD) and eigendecomposition |
+| **Scientific machine learning** | Surrogate modeling and data-driven dynamical systems |
+| **Signal processing** | Fourier transforms, impulse response analysis and spectral analysis |
+
+### Programming
+
+![MATLAB](https://img.shields.io/badge/MATLAB-B84E12?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+### Acoustics
+
+![STAR-CCM+](https://img.shields.io/badge/STAR--CCM%2B-005F87?style=flat-square) ![Ansys Fluent](https://img.shields.io/badge/Ansys_Fluent-855900?style=flat-square) ![Wave6](https://img.shields.io/badge/Wave6-174A78?style=flat-square) ![Treble](https://img.shields.io/badge/Treble-00695C?style=flat-square)
+
+### Additional Simulation & Meshing Tools
+
+![OpenFOAM](https://img.shields.io/badge/OpenFOAM-1B4D8A?style=flat-square) ![COMSOL](https://img.shields.io/badge/COMSOL-1261A0?style=flat-square) ![XFlow](https://img.shields.io/badge/XFlow-A53232?style=flat-square) ![Gmsh](https://img.shields.io/badge/Gmsh-336699?style=flat-square) ![Netgen](https://img.shields.io/badge/Netgen-447A4B?style=flat-square)
 
 [Engineering portfolio](https://satish-bonthu.github.io/) · [Contact me on LinkedIn](https://www.linkedin.com/in/satish-bonthu-cfd-guru/)
