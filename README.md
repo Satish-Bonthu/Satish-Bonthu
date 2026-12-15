@@ -7,7 +7,7 @@
 Computational Physics · Reduced Order Modeling · Scientific Computing · Engineering Software
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Engineering-152b35?style=flat-square)](https://satish-bonthu.github.io/)
-[![Precious Labs](https://img.shields.io/badge/Precious_Labs-Experiments-00695c?style=flat-square)](https://satish-bonthu.github.io/interactive-labs/)
+[![Precious Labs](https://img.shields.io/badge/Precious_Labs-Experiments-00695c?style=flat-square)](https://labs.preciouscompute.com/)
 [![Research](https://img.shields.io/badge/Research-ACUTE-32547b?style=flat-square)](https://acute.hi.is/projects/reduced-order-modeling-rom-of-room-acoustic-simulations/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square)](https://www.linkedin.com/in/satish-bonthu-cfd-guru/)
 
