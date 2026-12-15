@@ -28,11 +28,18 @@ Today, I am a researcher at the University of Iceland, developing reduced order 
 
 Alongside my research, I build numerical solvers and interactive engineering applications through **Precious Labs**, driven by a desire to make computational engineering more accessible to researchers, engineers and learners alike.
 
-## Current research
+## Research Focus
 
-- **Stability** — Identify why some reduced models produce growing pressure in a room where sound should decay.
-- **Structure preservation** — Account for the dynamics of absorbing walls when constructing a reduced basis.
-- **Parametric modeling** — Test whether one basis can predict room responses for wall impedances outside the training samples but within the sampled range.
+My research interests span computational physics, reduced order modeling, scientific computing and sustainability-driven engineering innovation.
+
+- **Structure-Preserving Model Order Reduction** — Developing numerically stable reduced-order formulations that preserve the underlying mathematical structure and account for boundary dynamics.
+- **Parametric Reduced Order Modeling** — Enabling efficient acoustic predictions for varying boundary impedances, material properties and source configurations.
+- **Non-Intrusive Reduced Order Modeling** — Investigating data-driven approaches for predicting acoustic responses from limited high-fidelity simulation data.
+- **Scientific Machine Learning** — Exploring the integration of machine learning with physics-based models for computationally efficient simulations.
+- **Numerical Methods and Solver Development** — Developing and benchmarking numerical algorithms and computational solvers for engineering applications.
+- **Sustainable Engineering, Innovation & Advocacy** — Applying computational engineering to energy efficiency, decarbonization and sustainable technology development, while advocating for environmentally responsible and socially equitable technological progress.
+
+My broader research interests include real-time auralization, acoustic digital twins, spatial audio, robotic acoustics and AI-assisted scientific computing.
 
 ## Precious Labs
 
