@@ -6,10 +6,13 @@
 
 Computational Physics · Reduced Order Modeling · Scientific Computing · Engineering Software
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Engineering-152b35?style=flat-square)](https://satish-bonthu.github.io/)
-[![Precious Labs](https://img.shields.io/badge/Precious_Labs-Experiments-00695c?style=flat-square)](https://labs.preciouscompute.com/)
-[![Research](https://img.shields.io/badge/Research-ACUTE-32547b?style=flat-square)](https://acute.hi.is/projects/reduced-order-modeling-rom-of-room-acoustic-simulations/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square)](https://www.linkedin.com/in/satish-bonthu-cfd-guru/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-172B36?style=flat-square&logo=githubpages&logoColor=white)](https://satish-bonthu.github.io/)
+[![Precious Labs](https://img.shields.io/badge/Precious_Labs-00695C?style=flat-square&logo=webgl&logoColor=white)](https://labs.preciouscompute.com/)
+[![ACUTE](https://img.shields.io/badge/ACUTE-294C7A?style=flat-square&logo=academia&logoColor=white)](https://acute.hi.is/projects/reduced-order-modeling-rom-of-room-acoustic-simulations/)
+[![ORCID](https://img.shields.io/badge/ORCID-527711?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-6269-9780)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-315BA5?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=nZa6E0YAAAAJ&hl=en)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-00776E?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Satish-Bonthu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/satish-bonthu-cfd-guru/)
 
 </div>
 
