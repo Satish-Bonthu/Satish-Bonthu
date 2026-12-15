@@ -20,6 +20,8 @@ Computational Physics · Reduced Order Modeling · Scientific Computing · Engin
 
 I am a mechanical engineer by profession and passion, with over 19 years of international experience in computational engineering.
 
+I provide independent [CFD consulting](https://satish-bonthu.github.io/consulting/) and technical expertise across diverse industries, addressing complex engineering challenges through numerical simulation, design optimization and multiphysics analysis.
+
 Having spent much of my career applying simulation technologies to multidisciplinary engineering challenges, I became increasingly interested in the mathematics, numerical methods and algorithms that make these simulations possible. This curiosity eventually led me back to academia.
 
 Today, I am a researcher at the University of Iceland, developing reduced order models for room acoustic simulations while exploring the intersection of computational physics, scientific computing and machine learning.
