@@ -16,13 +16,15 @@ Computational Physics · Reduced Order Modeling · Scientific Computing · Engin
 
 </div>
 
-## Professional Summary
+## About
 
-I've spent much of my career simulating how air moves around buildings. Today I also study how sound moves inside them.
+I am a mechanical engineer by profession and passion, with over 19 years of international experience in computational engineering.
 
-At the University of Iceland in Reykjavík, I develop reduced-order models for room acoustics. One question drives my research. **When an architect changes a wall material, how quickly can we predict what a listener will hear?**
+Having spent much of my career applying simulation technologies to multidisciplinary engineering challenges, I became increasingly interested in the mathematics, numerical methods and algorithms that make these simulations possible. This curiosity eventually led me back to academia.
 
-My work draws on more than 19 years in computer-aided engineering, including CFD consulting, technical leadership and product development across India, South Korea and Iceland.
+Today, I am a researcher at the University of Iceland, developing reduced order models for room acoustic simulations while exploring the intersection of computational physics, scientific computing and machine learning.
+
+Alongside my research, I build numerical solvers and interactive engineering applications through **Precious Labs**, driven by a desire to make computational engineering more accessible to researchers, engineers and learners alike.
 
 ## Current research
 
