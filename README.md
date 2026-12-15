@@ -13,7 +13,7 @@ Room acoustics · Computational fluid dynamics · Scientific software
 
 </div>
 
-## About me
+## Professional Summary
 
 I've spent much of my career simulating how air moves around buildings. Today I also study how sound moves inside them.
 
