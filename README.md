@@ -43,13 +43,50 @@ My broader research interests include real-time auralization, acoustic digital t
 
 ## Precious Labs
 
-I build interactive experiments that let you change one physical parameter and see what happens.
+*Where computational physics becomes an interactive experience.*
 
-| Experiment | Try this |
-| --- | --- |
-| [Room Resonance Lab](https://labs.preciouscompute.com/room-resonance/) | Change the room length and track the shift in resonant frequencies. |
-| [Room Excitation Lab](https://labs.preciouscompute.com/room-excitation/) | Move the source and compare the response at the receiver. |
-| [Didgeridoo Lab](https://labs.preciouscompute.com/didgeridoo/) | Explore how bore geometry affects acoustic resonance. |
+I built [Precious Labs](https://labs.preciouscompute.com/) to bring research, engineering software and hands-on learning together. In each browser-based experiment, you can change a physical parameter, see how the model responds and test your intuition.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://labs.preciouscompute.com/room-resonance/"><img src="assets/labs/room-resonance.gif" width="100%" alt="Acoustic mode in a rectangular room"></a><br>
+<strong><a href="https://labs.preciouscompute.com/room-resonance/">Room Resonance Lab →</a></strong><br>
+Change the room length. Where do the pressure nodes move?
+</td>
+<td width="50%" valign="top">
+<a href="https://labs.preciouscompute.com/room-excitation/"><img src="assets/labs/room-excitation.gif" width="100%" alt="Acoustic pressure field around a source"></a><br>
+<strong><a href="https://labs.preciouscompute.com/room-excitation/">Room Excitation Lab →</a></strong><br>
+Move the source and compare the response at a fixed microphone.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://labs.preciouscompute.com/didgeridoo/"><img src="assets/labs/didgeridoo.gif" width="100%" alt="Pressure pulse in a curved bore"></a><br>
+<strong><a href="https://labs.preciouscompute.com/didgeridoo/">Didgeridoo Lab →</a></strong><br>
+Reshape the bore and see which resonances shift.
+</td>
+<td width="50%" valign="top">
+<a href="https://labs.preciouscompute.com/tsunami/"><img src="assets/labs/tsunami.gif" width="100%" alt="Exploratory coastal simulation near Reykjavík"></a><br>
+<strong><a href="https://labs.preciouscompute.com/tsunami/">Iceland Tsunami Lab →</a></strong><br>
+Compare simulated wave arrivals at virtual gauges around Reykjavík.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://labs.preciouscompute.com/viking-hrtf/"><img src="assets/labs/viking-hrtf.gif" width="100%" alt="Measurement positions surrounding a mannequin"></a><br>
+<strong><a href="https://labs.preciouscompute.com/viking-hrtf/">Viking HRTF Lab →</a></strong><br>
+Change the source direction and compare the measured responses at each ear.
+</td>
+<td width="50%" valign="top">
+<a href="https://labs.preciouscompute.com/"><img src="assets/labs/explore.jpg" width="100%" alt="Precious Labs experiment directory"></a><br>
+<strong><a href="https://labs.preciouscompute.com/">Explore all labs →</a></strong><br>
+Browse the collection and choose your next experiment.
+</td>
+</tr>
+</table>
+
+**Behind the experiments** · Numerical solvers, parametric CAD, mesh generation, 3D visualization, signal processing and model order reduction.
 
 ## Selected research and engineering
 
